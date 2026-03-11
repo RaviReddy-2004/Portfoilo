@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ravi Teja | Portfolio</title>
+
+<style>
+
+/* GENERAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1e3c72);
+background-size:400% 400%;
+animation:gradientBG 10s ease infinite;
+color:white;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+background:#0f172a;
+}
+/* DARK MODE */
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.dark .project{
+background:#1e293b;
+}
+
+.dark nav{
+background:#020617;
+}
+
+.dark header{
+background:#020617;
+}
+
+/* HEADER */
+.header{
+display:flex;
+align-items:center;
+justify-content:flex-start;
+gap:20px;
+background:#111;
+color:white;
+padding:20px 40px;
+}
+
+/* Profile Image */
+
+.profile{
+width:80px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid #2f4863;
+transition:0.3s;
+}
+
+.profile:hover{
+transform:scale(1.5);
+}
+
+/* NAVBAR */
+
+nav{
+background:#1e3754;
+text-align:center;
+padding:5px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:12px 18px;
+display:inline-block;
+}
+
+nav a:hover{
+background:#324873;
+}
+
+/* BUTTONS */
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#152f50;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.toggle-btn{
+position:fixed;
+top:20px;
+right:20px;
+background:#193656;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* SECTIONS */
+
+section{
+padding:50px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skills span{
+background:#007BFF;
+color:white;
+padding:8px 15px;
+margin:5px;
+border-radius:5px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project{
+background:rgb(24, 49, 75);
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:transform 0.3s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+.project a{
+display:inline-block;
+margin-top:10px;
+color:#f8f4f4;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#007BFF;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* ANIMATIONS */
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:24px;
+}
+
+nav a{
+display:block;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:24px;
+}
+
+nav a{
+display:block;
+}
+
+}
+
+}
+
+</style>
+</head>
+
+<body>
+<div id="particles-js"></div>
+<button class="toggle-btn" onclick="toggleMode()">Dark Mode</button>
+
+<header class="header">
+<img src="profile.jpeg" alt="Ravi Teja" class="profile">
+<div>
+<h1>H K Raviteja Reddy</h1>
+<p>Python Full Stack Developer</p>
+
+<a href="resume.pdf" download class="btn">Download Resume</a>
+</div>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+
+<section id="about" class="fade">
+
+<div class="container">
+
+<h2>About Me</h2>
+
+<p><h3>
+Hello! My name is H K Raviteja Reddy, and I am a passionate technology enthusiast with a strong interest in Artificial Intelligence, Full Stack Development, and Data Analytics.I enjoy learning new technologies and building innovative projects that solve real-world problems.
+
+I have worked on several projects related to AI and web development, including systems for crop prediction and dynamic traffic control system. These projects helped me develop practical skills in programming, problem solving, and system design.</p>
+<br>
+<br>
+
+<p>
+    I am continuously improving my knowledge in areas like Python, Machine Learning, Web Development, and modern development frameworks. My goal is to become a skilled developer who can build intelligent systems that improve efficiency and support sustainable solutions.
+
+Apart from technical skills, I believe in continuous learning, teamwork, and creativity. I am always eager to explore new ideas, collaborate with others, and contribute to meaningful technology projects.
+</h3></p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="fade">
+
+<div class="container">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span>Python</span>
+<span>JavaScript</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>React</span>
+<span>Machine Learning</span>
+<span>YOLOv8</span>
+<span>FastAPI</span>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="fade">
+
+<div class="container">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<h3>AI Dynamic Traffic Control</h3>
+
+<p>
+AI-powered system that analyzes traffic density and adjusts traffic lights automatically.
+</p>
+
+<a href="https://github.com/RaviReddy-2004" target="_blank">View on GitHub</a>
+
+</div>
+
+<div class="project">
+
+<h3>AI Crop Prediction System</h3>
+
+<p>
+Machine learning model that predicts the best crop based on soil nutrients and weather data.
+</p>
+
+<a href="https://github.com/RaviReddy-2004" target="_blank">View on GitHub</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="fade">
+
+<div class="container contact">
+
+<h2>Contact</h2>
+
+<p>Email: hkraviteja@gmail.com</p>
+
+<p>Phone: +91 91080 21091</p>
+
+<p>GitHub:
+<a href="https://github.com/RaviReddy-2004" target="_blank">
+github.com/RaviReddy-2004
+</a>
+</p>
+
+<p>LinkedIn:
+<a href="https://www.linkedin.com/in/h-k-raviteja-reddy-949216375" target="_blank">
+linkedin.com/in/h-k-raviteja-reddy
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 H K Raviteja Reddy | Portfolio</p>
+
+</footer>
+
+<script>
+
+/* DARK MODE */
+
+function toggleMode(){
+document.body.classList.toggle("dark");
+}
+
+/* SCROLL ANIMATION */
+
+const elements=document.querySelectorAll(".fade");
+
+window.addEventListener("scroll",()=>{
+elements.forEach(el=>{
+const position=el.getBoundingClientRect().top;
+const screen=window.innerHeight;
+
+if(position<screen-100){
+el.classList.add("show");
+}
+});
+});
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+particlesJS("particles-js",{
+particles:{
+number:{value:80},
+color:{value:"#ffffff"},
+shape:{type:"circle"},
+opacity:{value:0.5},
+size:{value:3},
+line_linked:{
+enable:true,
+distance:150,
+color:"#ffffff",
+opacity:0.4,
+width:1
+},
+move:{
+enable:true,
+speed:3
+}
+},
+interactivity:{
+detect_on:"canvas",
+events:{
+onhover:{enable:true,mode:"repulse"},
+onclick:{enable:true,mode:"push"}
+}
+}
+});
+</script>
+
+</body>
+</html>
